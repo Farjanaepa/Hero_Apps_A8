@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router';
-
+import logo from '../assets/logo.png'
 const Navbar = () => {
     return (
         <div>
@@ -24,7 +24,7 @@ const Navbar = () => {
       </li>
       </ul>
     </div>
-    <Link to='/' className="text-xl">HomeDecor</Link>
+    <Link to='/' className="text-md flex items-center"><img src={logo} className='max-w-10' alt="" /><span className="font-semibold text-purple-600">HERO.IO</span></Link>
   </div>
   <div className="navbar-center">
     <ul className="menu menu-horizontal px-1  hidden lg:flex">

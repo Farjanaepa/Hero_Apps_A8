@@ -1,0 +1,542 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "title": "ChatEase",
+    "companyName": "SoftSpark Inc.",
+    "id": 1,
+    "description": "A smart chat app with AI enhancements.",
+    "size": 25.4,
+    "reviews": 1245,
+    "ratingAvg": 4.3,
+    "downloads": 560000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 460 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "title": "FitTrack",
+    "companyName": "WellnessWorks",
+    "id": 2,
+    "description": "Track your workouts and health metrics.",
+    "size": 31.2,
+    "reviews": 890,
+    "ratingAvg": 4.6,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 425 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "title": "PhotoMaster",
+    "companyName": "PixelCraft",
+    "id": 3,
+    "description": "Powerful photo editing in your pocket.",
+    "size": 50.7,
+    "reviews": 2340,
+    "ratingAvg": 4.7,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1255 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Readify",
+    "companyName": "BookBound Labs",
+    "id": 4,
+    "description": "E-book reader & personal library.",
+    "size": 18.9,
+    "reviews": 780,
+    "ratingAvg": 4.2,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 260 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1553531888-9ab5a96c0e93",
+    "title": "FoodieGo",
+    "companyName": "TasteTech",
+    "id": 5,
+    "description": "Order food from local restaurants fast.",
+    "size": 22.3,
+    "reviews": 1580,
+    "ratingAvg": 4.5,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 710 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+    "title": "TravelMate",
+    "companyName": "WanderSoft",
+    "id": 6,
+    "description": "All-in-one travel planner & guide.",
+    "size": 28.0,
+    "reviews": 1350,
+    "ratingAvg": 4.4,
+    "downloads": 370000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 190 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 510 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1476958526483-36efcaa80c9f",
+    "title": "MindSpace",
+    "companyName": "QuietTech",
+    "id": 7,
+    "description": "Meditation & mindfulness app.",
+    "size": 15.6,
+    "reviews": 630,
+    "ratingAvg": 4.8,
+    "downloads": 290000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 50 },
+      {  "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7",
+    "title": "NewsWave",
+    "companyName": "Informed Media",
+    "id": 8,
+    "description": "Personalized news & articles feed.",
+    "size": 27.9,
+    "reviews": 1020,
+    "ratingAvg": 4.3,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 460 },
+      { "name": "5 star", "count": 300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1485217988980-11786ced9454",
+    "title": "MusicFlow",
+    "companyName": "SoundWave Studios",
+    "id": 9,
+    "description": "Stream music & create playlists.",
+    "size": 33.4,
+    "reviews": 2140,
+    "ratingAvg": 4.6,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 750 },
+      { "name": "5 star", "count": 1120 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e",
+    "title": "Taskly",
+    "companyName": "Productive Labs",
+    "id": 10,
+    "description": "Task manager & productivity tool.",
+    "size": 12.8,
+    "reviews": 960,
+    "ratingAvg": 4.5,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 440 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa",
+    "title": "MapQuest",
+    "companyName": "Navigator Co.",
+    "id": 11,
+    "description": "Live maps & navigation.",
+    "size": 29.5,
+    "reviews": 1780,
+    "ratingAvg": 4.4,
+    "downloads": 460000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 780 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "HealthPlus",
+    "companyName": "WellLife",
+    "id": 12,
+    "description": "Track your health vitals daily.",
+    "size": 24.7,
+    "reviews": 840,
+    "ratingAvg": 4.2,
+    "downloads": 195000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 280 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "WeatherWatch",
+    "companyName": "SkyCast",
+    "id": 13,
+    "description": "Accurate weather forecasting.",
+    "size": 16.3,
+    "reviews": 1120,
+    "ratingAvg": 4.5,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 22 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 513 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
+    "title": "LearnIt",
+    "companyName": "EduWave",
+    "id": 14,
+    "description": "Learn new skills with courses.",
+    "size": 38.9,
+    "reviews": 1570,
+    "ratingAvg": 4.7,
+    "downloads": 550000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 520 },
+      { "name": "5 star", "count": 835 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "title": "VaultSafe",
+    "companyName": "SecureWare",
+    "id": 15,
+    "description": "Encrypt and secure your files.",
+    "size": 21.5,
+    "reviews": 730,
+    "ratingAvg": 4.4,
+    "downloads": 160000,
+    "ratings": [
+      { "name": "1 star", "count": 18 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 297 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517502166878-35c93a0072bb",
+    "title": "ShopEase",
+    "companyName": "RetailTech",
+    "id": 16,
+    "description": "Online shopping made simple.",
+    "size": 26.4,
+    "reviews": 2030,
+    "ratingAvg": 4.5,
+    "downloads": 680000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1030 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "TimerPro",
+    "companyName": "TimeTools",
+    "id": 17,
+    "description": "Multiple timers & alarms.",
+    "size": 8.9,
+    "reviews": 510,
+    "ratingAvg": 4.1,
+    "downloads": 125000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 190 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "HabitFlow",
+    "companyName": "DailyApps",
+    "id": 18,
+    "description": "Build and track your habits.",
+    "size": 14.7,
+    "reviews": 770,
+    "ratingAvg": 4.3,
+    "downloads": 240000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 280 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "LanguageBuddy",
+    "companyName": "LinguaApps",
+    "id": 19,
+    "description": "Learn new languages interactively.",
+    "size": 29.1,
+    "reviews": 920,
+    "ratingAvg": 4.6,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 455 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "BudgetBuddy",
+    "companyName": "MoneyWise",
+    "id": 20,
+    "description": "Manage your finances easily.",
+    "size": 17.2,
+    "reviews": 680,
+    "ratingAvg": 4.2,
+    "downloads": 175000,
+    "ratings": [
+      { "name": "1 star", "count": 22 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 306 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "GreenHome",
+    "companyName": "EcoTech",
+    "id": 21,
+    "description": "Smart home & energy control.",
+    "size": 20.5,
+    "reviews": 940,
+    "ratingAvg": 4.4,
+    "downloads": 260000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e",
+    "title": "PetCare",
+    "companyName": "PetSoft",
+    "id": 22,
+    "description": "Track your pet’s health & activity.",
+    "size": 13.8,
+    "reviews": 510,
+    "ratingAvg": 4.3,
+    "downloads": 140000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 210 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1485217988980-11786ced9454",
+    "title": "MusicJam",
+    "companyName": "BeatLabs",
+    "id": 23,
+    "description": "Play, share, and edit tracks.",
+    "size": 36.8,
+    "reviews": 1240,
+    "ratingAvg": 4.6,
+    "downloads": 490000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
+    "title": "CodeMaster",
+    "companyName": "DevTools Inc.",
+    "id": 24,
+    "description": "Learn programming on the go.",
+    "size": 45.2,
+    "reviews": 1680,
+    "ratingAvg": 4.7,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 830 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1476958526483-36efcaa80c9f",
+    "title": "SleepWell",
+    "companyName": "Restful Tech",
+    "id": 25,
+    "description": "Sleep tracking & tips for better rest.",
+    "size": 10.5,
+    "reviews": 570,
+    "ratingAvg": 4.2,
+    "downloads": 130000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 245 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "ScanDoc",
+    "companyName": "Paperless Inc.",
+    "id": 26,
+    "description": "Scan, store & share documents digitally.",
+    "size": 19.4,
+    "reviews": 820,
+    "ratingAvg": 4.4,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 340 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "TranslatorX",
+    "companyName": "LinguaSoft",
+    "id": 27,
+    "description": "Instant text & voice translation.",
+    "size": 27.6,
+    "reviews": 1120,
+    "ratingAvg": 4.5,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 535 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa",
+    "title": "Eventify",
+    "companyName": "GatherTech",
+    "id": 28,
+    "description": "Create and manage events easily.",
+    "size": 16.8,
+    "reviews": 760,
+    "ratingAvg": 4.3,
+    "downloads": 190000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 330 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "title": "VaultCam",
+    "companyName": "SecureVision",
+    "id": 29,
+    "description": "Secure home camera + alerts.",
+    "size": 23.5,
+    "reviews": 900,
+    "ratingAvg": 4.5,
+    "downloads": 240000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 310 },
+      { "name": "5 star", "count": 410 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1591696205602-48a69df2d3bb",
+    "title": "VoiceNote",
+    "companyName": "MemoTech",
+    "id": 30,
+    "description": "Voice notes + transcription.",
+    "size": 11.2,
+    "reviews": 610,
+    "ratingAvg": 4.3,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 295 }
+    ]
+  }
+]

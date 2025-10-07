@@ -1,4 +1,5 @@
 import React from 'react';
+import StoreButtons from './StoreButtons';
 
 const BannerText = () => {
     return (
@@ -13,6 +14,8 @@ const BannerText = () => {
         to make everyday life simpler, smarter, and more exciting. 
         Our goal is to turn your ideas into digital experiences that truly make an impact.
       </p>
+
+      <StoreButtons/>
     </div>
     );
 };
