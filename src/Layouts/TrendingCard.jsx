@@ -33,7 +33,7 @@ const TrendingCard = ({ card }) => {
     </div> */}
   </div>
 </div>
-</Link>
+      </Link>
     );
 };
 
