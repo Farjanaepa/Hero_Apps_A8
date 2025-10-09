@@ -20,6 +20,8 @@ import Installation from '../Pages/Installation';
     index: true,
     element: <Home />,
     loader : () => fetch('./appdata.json')
+
+    
   },
 
    {

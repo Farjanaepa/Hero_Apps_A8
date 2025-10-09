@@ -1,7 +1,13 @@
 import React from 'react';
 import { Link, NavLink } from 'react-router';
 import logo from '../assets/logo.png'
+import git from '../assets/github.png'
 const Navbar = () => {
+
+  const activeClass =
+  "text-purple-600 font-semibold border-b-2 border-purple-600 pb-1";
+const inactiveClass = "text-gray-600 hover:text-purple-400 pb-1";
+
     return (
         <div>
             <div className="navbar bg-base-100 shadow-sm">
@@ -14,13 +20,21 @@ const Navbar = () => {
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
         <li>
-        <NavLink to='/'>Home</NavLink>
+        <NavLink to='/'
+         end
+         className={({ isActive }) => (isActive ? activeClass : inactiveClass)}>Home</NavLink>
       </li>
       <li>
-        <NavLink to='/apps'>Apps</NavLink>
+        <NavLink to='/apps'
+         className={({ isActive }) =>
+          isActive ? activeClass : inactiveClass
+        }>Apps</NavLink>
       </li>
       <li>
-        <NavLink to='/installapps'>Installation</NavLink>
+        <NavLink to='/installapps'
+         className={({ isActive }) =>
+          isActive ? activeClass : inactiveClass
+        }>Installation</NavLink>
       </li>
       </ul>
     </div>
@@ -29,20 +43,28 @@ const Navbar = () => {
   <div className="navbar-center">
     <ul className="menu menu-horizontal px-1  hidden lg:flex">
        <li>
-        <NavLink to='/'>Home</NavLink>
+        <NavLink to='/'
+         end
+         className={({ isActive }) => (isActive ? activeClass : inactiveClass)}>Home</NavLink>
       </li>
       <li>
-        <NavLink to='/apps'>Apps</NavLink>
+        <NavLink to='/apps'
+         className={({ isActive }) =>
+          isActive ? activeClass : inactiveClass
+        }>Apps</NavLink>
       </li>
       <li>
-        <NavLink to='/installapps'>Installation</NavLink>
+        <NavLink to='/installapps'
+         className={({ isActive }) =>
+          isActive ? activeClass : inactiveClass
+        }>Installation</NavLink>
       </li>
      
     </ul>
   </div>
   <div className="navbar-end">
     
-    <NavLink to='/installapps' className="btn">Visit Shop</NavLink>
+    <NavLink to='/installapps' className="btn bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white"><img src={git} className='w-6 p-[2px] bg-white rounded-xl ' alt="" />Contribute</NavLink>
     
   </div>
         </div>

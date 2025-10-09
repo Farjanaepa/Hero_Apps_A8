@@ -1,7 +1,15 @@
 import React from 'react';
 
 const TrendingCard = ({ card }) => {
- const {companyname,image,downloads,rating} = card
+ const {companyName,image,downloads,ratingAvg} = card
+
+  const formatDownloads = (num) => {
+    if (num >= 1000000) return (num / 1000000).toFixed(1) + "M+";
+    if (num >= 1000) return (num / 1000).toFixed(1) + "K+";
+    return num;
+  };
+
+ 
     return (
         <div className="card bg-base-100 shadow-sm hover:scale-100 transition">
   <figure className='h-48 overflow-hidden'>
@@ -10,13 +18,14 @@ const TrendingCard = ({ card }) => {
       alt="img" />
   </figure>
   <div className="card-body">
-    <h2 className="card-title">{companyname}</h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-    <p> {downloads}</p>
-    <p>Rating : {rating}</p>
-    <div className="card-actions justify-end">
+    <h2 className="card-title">{companyName}</h2>
+    <div className="flex justify-between items-center text-sm text-gray-600 mt-1">
+          <p>{formatDownloads(downloads)} </p>
+          <p>⭐ {ratingAvg} </p>
+        </div>
+    {/* <div className="card-actions justify-end">
       <button className="btn btn-primary">Buy Now</button>
-    </div>
+    </div> */}
   </div>
 </div>
     );

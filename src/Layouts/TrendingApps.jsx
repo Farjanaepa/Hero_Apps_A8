@@ -1,9 +1,10 @@
 import React from 'react';
-import { Link, useLoaderData } from 'react-router';
+import { Link } from 'react-router';
 import TrendingCard from './TrendingCard';
+import useApps from '../Hooks/useApps';
 
 const TrendingApps = () => {
-     const appData = useLoaderData()
+    const {appData, loading, error} = useApps()
     const featuredappData= appData.slice(0,8)
     return (
         <div>
@@ -19,7 +20,7 @@ const TrendingApps = () => {
           }
          </div>
          <div className='text-center p-8'>
-            <Link className='btn btn-outline' to='/apps'>Show All</Link>
+            <Link className='btn btn-outline bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white' to='/apps'>Show All</Link>
          </div>
         </div>
     );
