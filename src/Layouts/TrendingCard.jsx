@@ -1,9 +1,10 @@
 import React from 'react';
 import downloadpng from '../assets/icon-downloads.png'
 import star from '../assets/icon-ratings.png'
+import { Link } from 'react-router';
 
 const TrendingCard = ({ card }) => {
- const {companyName,image,downloads,ratingAvg} = card
+ const {companyName,image,downloads,ratingAvg,id} = card
 
   const formatDownloads = (num) => {
     if (num >= 1000000) return (num / 1000000).toFixed(1) + "M+";
@@ -13,7 +14,9 @@ const TrendingCard = ({ card }) => {
 
  
     return (
-        <div className="card p-0 bg-base-100 shadow-sm hover:scale-100 transition">
+      <Link to={`/product/${id}`}>
+        <div className="card p-0 bg-base-100 shadow-sm hover:scale-100 transition cursor-pointer">
+          
   <figure className='h-48 overflow-hidden'>
     <img className='w-full object-cover'
       src={image}
@@ -30,6 +33,7 @@ const TrendingCard = ({ card }) => {
     </div> */}
   </div>
 </div>
+</Link>
     );
 };
 
