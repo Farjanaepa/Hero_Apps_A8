@@ -4,7 +4,7 @@ import TrendingCard from './TrendingCard';
 import useApps from '../Hooks/useApps';
 
 const TrendingApps = () => {
-    const {appData, loading, error} = useApps()
+    const {appData} = useApps()
     const featuredappData= appData.slice(0,8)
     return (
         <div>
