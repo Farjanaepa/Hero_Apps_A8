@@ -10,7 +10,7 @@ const inactiveClass = "text-gray-600 hover:text-purple-400 pb-1";
 
     return (
        
-<div className="navbar bg-base-100 shadow-sm">
+<div className="navbar w-full bg-base-100 shadow-sm">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

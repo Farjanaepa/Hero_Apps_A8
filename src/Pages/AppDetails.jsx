@@ -1,89 +1,176 @@
-import React from 'react';
-import useApps from '../Hooks/useApps';
-import { useParams } from 'react-router';
+import React, { useState, useEffect, useMemo } from "react";
+import { useParams, useNavigate } from "react-router";
+import useApps from "../Hooks/useApps";
+import Download from "../assets/icon-downloads.png";
+import Star from "../assets/icon-ratings.png";
+import Review from "../assets/icon-review.png";
+import LoadingSpinner from "../Component/LoadingSpinner";
+import {
+  ResponsiveContainer,
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  Tooltip,
+  CartesianGrid,
+  Cell,
+} from "recharts";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
-import downloadpng from '../assets/icon-downloads.png'
-import star from '../assets/icon-ratings.png'
+const AppsDetails = () => {
+  const { id } = useParams();
+  const { appData, loading, error } = useApps();
+  const navigate = useNavigate();
 
-const AppDetails = () => {
-    const { id } = useParams()
-     const { appData, loading, error } = useApps()
-     console.log(appData)
+  const [installed, setInstalled] = useState(false);
 
-     const card = appData.find(p => String(p.id) === id)
-     console.log(card)
+  const appDetails = appData.find((app) => String(app.id) === id);
 
-     if(loading) return <p> loading....</p>
-    const {companyName,image,downloads,ratingAvg} = card || {}
+  // Check if already installed
+  useEffect(() => {
+    if (!appDetails) return;
+    const installs = JSON.parse(localStorage.getItem("install") || "[]");
+    if (installs.find((i) => i.id === appDetails.id)) setInstalled(true);
+  }, [appDetails]);
 
-  
-    // const handleAddToinstall = () =>{
+  // Handle Install Click
+  const handleInstall = () => {
+    if (!appDetails || installed) return;
 
-    //   const existingList= JSON.parse(localStorage.getItem('install'))
-    //   let updatedList = []
-    //   if (existingList) {
-    //    const isDuplicate = existingList.some(p => p.id === card.id)
-    //     if (isDuplicate) return alert ('sorry vai') 
-    //       updatedList = [...existingList, card]
-          
-    //     } else {
-    //       updatedList.push(card)
-    //     }
-    //     localStorage.setItem('install' , JSON.stringify(updatedList))
+    const installs = JSON.parse(localStorage.getItem("install") || "[]");
+    installs.push({
+      id: appDetails.id,
+      title: appDetails.title,
+      image: appDetails.image,
+      companyName: appDetails.companyName,
+      downloads: appDetails.downloads,
+      ratingAvg: appDetails.ratingAvg,
+      size: appDetails.size,
+      ratings: appDetails.ratings,
+      installedAt: new Date().toISOString(),
+    });
+    localStorage.setItem("install", JSON.stringify(installs));
 
-    //   }
-    
+    setInstalled(true);
+    toast.success("✅ Install Successful!", { position: "top-center", autoClose: 2000 });
 
-    const handleAddToinstall = () => {
-      if (!card) return alert('App data not loaded yet');
-    
-      const existingList = JSON.parse(localStorage.getItem('install'));
-      let updatedList = [];
-    
-      if (Array.isArray(existingList)) {
-        const isDuplicate = existingList.some(p => p.id === card.id);
-        if (isDuplicate) return alert('sorry vai');
-        updatedList = [...existingList, card];
-      } else {
-        updatedList = [card];
-      }
-    
-      localStorage.setItem('install', JSON.stringify(updatedList));
-    };
-    
+    // Optional redirect after toast
+    setTimeout(() => {
+      navigate("/installapps");
+    }, 2200);
+  };
+
+  const ratingData = useMemo(() => {
+    if (!appDetails || !Array.isArray(appDetails.ratings)) return [];
+    const order = ["5 star", "4 star", "3 star", "2 star", "1 star"];
+    const map = {};
+    appDetails.ratings.forEach((r) => (map[r.name] = Number(r.count) || 0));
+    return order.map((label) => ({ name: label, count: map[label] ?? 0 }));
+  }, [appDetails]);
+
+  const colors = ["#f97316", "#fb923c", "#f59e0b", "#fbbf24", "#fde68a"];
 
 
-    const formatDownloads = (num) => {
-      if (num >= 1000000) return (num / 1000000).toFixed(1) + "M+";
-      if (num >= 1000) return (num / 1000).toFixed(1) + "K+";
-      return num;
-    };
-  
-    return (
-        <div>
-            
-        <div className="card p-0 bg-base-100 shadow-sm hover:scale-100 transition cursor-pointer">
-          
-  <figure className='h-48 overflow-hidden'>
-    <img className='w-full object-cover'
-      src={image}
-      alt="img" />
-  </figure>
-  <div className="card-body p-0 ">
-    <h2 className="card-title">{companyName}</h2>
-    <div className="flex justify-between items-center gap-10 text-sm text-gray-600 mt-1">
-          <span className='flex gap-2 bg-[#F1F5E8] px-2 py-1 w-25 rounded-md text-green-500'> <img src={downloadpng} alt="downloads" className="w-4 h-4" />{formatDownloads(downloads)} </span>
-          <span className='flex gap-2s item-center bg-[#FFF0E1] px-2 py-1 rounded-md text-orange-500'><img src={star} className='w-4 h-4' alt="" /> {ratingAvg} </span>
-     </div>
-     <div className="card-actions justify-end">
-      <button onClick={handleAddToinstall} to={`/product/${id}`} className="btn btn-primary">Install</button>
-    </div>
-    
-  </div>
-</div>
-     
+
+if (loading) return <LoadingSpinner />;
+  if (error) return <p className="text-center py-6 text-red-500">{error.message}</p>;
+  if (!appDetails) return <p className="text-center py-6">App not found.</p>;
+
+  return (
+    <div className="max-w-6xl mx-auto p-6 space-y-10">
+
+      <ToastContainer />
+
+      <div className="flex flex-col md:flex-row gap-6 border-b pb-6">
+        <div className="w-full md:w-1/3 flex-shrink-0">
+          <img
+            className="w-full h-60 rounded-md"
+            src={appDetails.image}
+            alt={appDetails.title}
+          />
         </div>
-    );
+
+        <div className="w-full md:w-2/3 flex flex-col gap-4 text-left">
+          <h1 className="text-3xl md:text-4xl font-semibold">{appDetails.title}</h1>
+          <p className="text-gray-500 text-sm md:text-base">
+            Developed by{" "}
+            <a href="#" className="text-blue-600 hover:underline">
+              {appDetails.companyName}
+            </a>
+          </p>
+
+        
+          <div className="flex flex-wrap gap-6 mt-4">
+            <div className="flex flex-col items-center">
+              <img className="w-8 mb-1" src={Download} alt="Downloads" />
+              <p className="text-sm text-gray-500">Downloads</p>
+              <p className="text-lg font-bold">{appDetails.downloads}</p>
+            </div>
+            <div className="flex flex-col items-center">
+              <img className="w-8 mb-1" src={Star} alt="Rating" />
+              <p className="text-sm text-gray-500">Avg Ratings</p>
+              <p className="text-lg font-bold">{appDetails.ratingAvg}</p>
+            </div>
+            <div className="flex flex-col items-center">
+              <img className="w-8 mb-1" src={Review} alt="Review" />
+              <p className="text-sm text-gray-500">Total Reviews</p>
+              <p className="text-lg font-bold">{appDetails.reviews}</p>
+            </div>
+          </div>
+
+       
+          <div className="flex flex-wrap gap-4 mt-4">
+            <button
+              onClick={handleInstall}
+              disabled={installed}
+              className={`px-6 py-2 rounded-lg font-semibold shadow ${
+                installed
+                  ? "bg-gray-300 text-gray-700 cursor-not-allowed"
+                  : "bg-green-500 hover:bg-green-600 text-white"
+              }`}
+            >
+              {installed
+                ? "Installed"
+                : `Install Now (${appDetails.size} MB)`}
+            </button>
+          </div>
+        </div>
+      </div>
+
+  
+      <div>
+        <h2 className="text-lg font-semibold mb-4">Ratings Breakdown</h2>
+        <div className="w-full h-64 bg-white p-4 rounded-md shadow">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart
+              layout="vertical"
+              data={ratingData}
+              margin={{ top: 10, right: 20, left: 20, bottom: 10 }}
+            >
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis type="number" />
+              <YAxis dataKey="name" type="category" width={80} />
+              <Tooltip formatter={(value) => [value, "Count"]} />
+              <Bar dataKey="count" barSize={18}>
+                {ratingData.map((entry, idx) => (
+                  <Cell key={`cell-${idx}`} fill={colors[idx % colors.length]} />
+                ))}
+              </Bar>
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+      </div>
+
+    
+      <div>
+        <h2 className="text-lg font-semibold mb-2">Description</h2>
+        <p className="text-gray-600 leading-relaxed">
+          {appDetails.description || "No description available."}
+        </p>
+      </div>
+    </div>
+  );
 };
 
-export default AppDetails;
+export default AppsDetails;

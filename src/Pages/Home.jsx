@@ -6,7 +6,7 @@ import TrendingApps from '../Layouts/TrendingApps';
 const Home = () => {
     return (
         <div>
-            <h1> I am Home</h1>
+           
             <BannerText />
             <Banner />
             <TrendingApps />
