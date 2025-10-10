@@ -53,7 +53,7 @@ const AppsDetails = () => {
     localStorage.setItem("install", JSON.stringify(installs));
 
     setInstalled(true);
-    toast.success("✅ Install Successful!", { position: "top-center", autoClose: 2000 });
+    toast.success(" Install Successful!", { position: "top-center", autoClose: 2000 });
 
     // Optional redirect after toast
     setTimeout(() => {
