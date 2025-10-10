@@ -9,8 +9,8 @@ const Navbar = () => {
 const inactiveClass = "text-gray-600 hover:text-purple-400 pb-1";
 
     return (
-        <div>
-            <div className="navbar bg-base-100 shadow-sm">
+       
+<div className="navbar bg-base-100 shadow-sm">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -67,8 +67,8 @@ const inactiveClass = "text-gray-600 hover:text-purple-400 pb-1";
     <NavLink to='/installapps' className="btn bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white"><img src={git} className='w-6 p-[2px] bg-white rounded-xl ' alt="" />Contribute</NavLink>
     
   </div>
-        </div>
-        </div>
+ </div>
+      
     );
 };
 
