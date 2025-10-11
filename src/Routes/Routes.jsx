@@ -21,7 +21,7 @@ const router = createBrowserRouter([
             <Home />
           </PageLoader>
         ),
-        loader: () => fetch("./appdata.json"),
+        loader: () => fetch("/appdata.json"),
       },
       {
         path: "/apps",
