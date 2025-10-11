@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo } from "react";
-import { useParams, useNavigate } from "react-router";
+import { useParams } from "react-router";
 import useApps from "../Hooks/useApps";
 import Download from "../assets/icon-downloads.png";
 import Star from "../assets/icon-ratings.png";
@@ -21,20 +21,21 @@ import "react-toastify/dist/ReactToastify.css";
 const AppsDetails = () => {
   const { id } = useParams();
   const { appData, loading, error } = useApps();
-  const navigate = useNavigate();
+ 
 
   const [installed, setInstalled] = useState(false);
 
   const appDetails = appData.find((app) => String(app.id) === id);
 
-  // Check if already installed
+
+
+
   useEffect(() => {
     if (!appDetails) return;
     const installs = JSON.parse(localStorage.getItem("install") || "[]");
     if (installs.find((i) => i.id === appDetails.id)) setInstalled(true);
   }, [appDetails]);
 
-  // Handle Install Click
   const handleInstall = () => {
     if (!appDetails || installed) return;
 
@@ -55,10 +56,7 @@ const AppsDetails = () => {
     setInstalled(true);
     toast.success(" Install Successful!", { position: "top-center", autoClose: 2000 });
 
-    // Optional redirect after toast
-    setTimeout(() => {
-      navigate("/installapps");
-    }, 2200);
+   
   };
 
   const ratingData = useMemo(() => {
@@ -100,7 +98,7 @@ if (loading) return <LoadingSpinner />;
             </a>
           </p>
 
-        
+       
           <div className="flex flex-wrap gap-6 mt-4">
             <div className="flex flex-col items-center">
               <img className="w-8 mb-1" src={Download} alt="Downloads" />
@@ -140,7 +138,7 @@ if (loading) return <LoadingSpinner />;
 
   
       <div>
-        <h2 className="text-lg font-semibold mb-4">Ratings Breakdown</h2>
+        <h2 className="text-lg font-semibold mb-4 text-left">Ratings</h2>
         <div className="w-full h-64 bg-white p-4 rounded-md shadow">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart

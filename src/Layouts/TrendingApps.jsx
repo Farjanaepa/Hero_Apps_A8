@@ -7,7 +7,7 @@ const TrendingApps = () => {
     const {appData} = useApps()
     const featuredappData= appData.slice(0,8)
     return (
-        <div>
+        <div className='max-w-[1440px] mx-auto text-center px-4 py-10'>
             <div className='text-center p-6'>
                 <h1 className='text-6xl font-semibold'>Trending Apps</h1>
                 <p className='p-6'>Explore All Trending Apps on the Market developed by us</p>

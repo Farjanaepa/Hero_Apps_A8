@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from "react";
 import useApps from "../Hooks/useApps";
 import TrendingCard from "../Layouts/TrendingCard";
-import LoadingSpinner from "../Component/LoadingSpinner"; // Spinner component path check
+import LoadingSpinner from "../Component/LoadingSpinner"; 
+import errorimg from '../assets/App-Error.png'
+import { Link } from "react-router";
 
 const Apps = () => {
   const { appData, loading: initialLoading } = useApps();
@@ -21,10 +23,10 @@ const Apps = () => {
         : appData;
       setFilteredApps(results);
       setLoading(false);
-    }, 300); // small delay to show spinner
+    }, 300); 
   };
 
-  // update filteredApps when appData changes
+ 
   useEffect(() => {
     setFilteredApps(appData);
   }, [appData]);
@@ -39,7 +41,7 @@ const Apps = () => {
   return (
     <div>
       <div className="text-center p-6">
-        <h1 className="text-6xl font-semibold">Our All Applications</h1>
+        <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold">Our All Applications</h1>
         <p className="p-6">
           Explore All Trending Apps on the Market developed by us. We code for
           Millions
@@ -76,15 +78,36 @@ const Apps = () => {
 
       </div>
 
-      {loading ? (
-        <LoadingSpinner />
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2">
-          {filteredApps.map((card) => (
-            <TrendingCard key={card.id} card={card} />
-          ))}
+     {loading ? (
+  <LoadingSpinner />
+) : search.trim() && filteredApps.length === 0 ? (
+  <div className="text-center p-10">
+          <img
+            src={errorimg}
+            alt="404 Error"
+            className="mx-auto w-[320px] mb-8"
+          />
+          <h1 className="text-[48px] font-bold text-gray-800">
+            Oops! App Not Found!
+          </h1>
+          <p className="text-gray-500 mb-6">
+            The app you are requesting is not found on our system, please try another apps.
+          </p>
+          <Link
+            to="/"
+            className="inline-block bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white px-6 py-3 rounded-md hover:opacity-90 transition"
+          >
+            Go Back Home
+          </Link>
         </div>
-      )}
+) : (
+  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2">
+    {filteredApps.map((card) => (
+      <TrendingCard key={card.id} card={card} />
+    ))}
+  </div>
+)}
+
     </div>
   );
 };

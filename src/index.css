@@ -8,3 +8,6 @@
   .animate-spin-slow {
     animation: spin-slow 1.5s linear infinite;
   }
+  body{
+    background-color: rgb(253, 245, 253);
+  }

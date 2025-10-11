@@ -1,23 +1,30 @@
 import React from 'react';
+import footerimg from '../assets/logo.png'
+import { Link } from 'react-router';
 
 const Footer = () => {
     return (
-       <footer className="footer footer-horizontal bg-base-300 text-base-content p-10 w-full mx-auto">
-  <nav>
+      <footer className="w-full bg-base-300 text-center p-10">
+  <div className="max-w-[1440px] mx-auto flex flex-col md:flex-row md:justify-between flex-wrap gap-6">
+        <nav className='flex flex-col'>
+     <Link to='/' className="text-md flex items-center"><img src={footerimg} className='max-w-10' alt="" /><span className="font-semibold text-purple-600">HERO.IO</span></Link>
+    
+     </nav>
+  <nav className='flex flex-col text-left'>
     <h6 className="footer-title">Services</h6>
     <a className="link link-hover">Branding</a>
     <a className="link link-hover">Design</a>
     <a className="link link-hover">Marketing</a>
     <a className="link link-hover">Advertisement</a>
   </nav>
-  <nav>
+  <nav className='flex flex-col text-left'>
     <h6 className="footer-title">Company</h6>
     <a className="link link-hover">About us</a>
     <a className="link link-hover">Contact</a>
   
     <a className="link link-hover">Press kit</a>
   </nav>
-  <nav>
+  <nav className='flex flex-col'>
     <h6 className="footer-title">Social</h6>
     <div className="grid grid-flow-col gap-4">
       <a>
@@ -55,6 +62,8 @@ const Footer = () => {
       </a>
     </div>
   </nav>
+    </div>
+
 </footer>
     );
 };

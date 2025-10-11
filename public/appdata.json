@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "FocusFlow",
     "companyName": "CalmForge",
     "description": "FocusFlow is a purpose-built concentration assistant that turns scattered work into a disciplined routine. It blends proven Pomodoro cycles with adaptive timers that learn your attention rhythm over time. Users can tag tasks, attach short notes to sessions, and review heatmaps showing when their focus peaks during the day. The app provides gentle ambient audio, automatic session logging, and achievement streaks to keep momentum. A built-in analytics dashboard surfaces which tasks consistently overrun, helping you redesign your schedule. Because the UX is intentionally minimal, distractions are reduced and the brain can settle into sustained work. Whether you’re studying, coding, or preparing presentations, FocusFlow becomes a personal trainer for focused productivity.",
@@ -19,7 +19,7 @@
   },
   {
     "id": 2,
-    "image": "https://images.unsplash.com/photo-1523475496153-3d6cc8b27f8b",
+    "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "PhotoMaster",
     "companyName": "PixelCraft",
     "description": "PhotoMaster is designed for people who want pro-level edits without complexity. The app offers layered editing, AI-assisted sky replacement, one-tap color grading, and a library of designer presets that adapt to your image. Users can crop, retouch skin, remove objects, and export in multiple formats without leaving the mobile editor. The interface balances power and clarity: advanced tools are tucked into contextual menus while the main canvas stays uncluttered. Projects persist across devices through cloud sync, so you can start on phone and finish on tablet. The community gallery highlights trending styles and tutorials so users can learn advanced techniques quickly.",
@@ -37,7 +37,7 @@
   },
   {
     "id": 3,
-    "image": "https://images.unsplash.com/photo-1510557880182-3bbf6a0e0c5a",
+    "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "FitPulse",
     "companyName": "WellnessWorks",
     "description": "FitPulse is a holistic fitness companion that adapts to busy lives. It combines short guided workouts, adaptive daily plans, nutrition tracking, and recovery reminders into a single flow. Workouts are built from modular blocks so users can mix strength, mobility, and cardio in a single session. Each plan adjusts intensity based on your sleep, previous workouts, and heart-rate recovery. Integrated challenges and community groups help users stay motivated, while the coach insights explain progress in plain language. The app also integrates wearable data for more actionable recovery and training recommendations.",
@@ -55,7 +55,7 @@
   },
   {
     "id": 4,
-    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "PocketChef",
     "companyName": "SavorLabs",
     "description": "PocketChef makes home cooking approachable and delightful. It offers step-by-step guided recipes that adapt ingredient quantities to your pantry and serving size. The interactive cooking mode keeps the screen readable and uses voice prompts so hands stay free. Users can save family recipes, convert measurements, and generate shopping lists automatically. The app also suggests weekly meal plans that match dietary preferences and seasonal produce. With video tips from chefs and instant substitution suggestions for missing ingredients, PocketChef reduces decision fatigue and makes cooking an enjoyable habit.",
@@ -73,7 +73,7 @@
   },
   {
     "id": 5,
-    "image": "https://images.unsplash.com/photo-1516117172878-fd2c41f4a759",
+    "image": "https://i.ibb.co/kgvnynt8/demo-app-6.webp",
     "title": "MoneyMate",
     "companyName": "LedgerLane",
     "description": "MoneyMate is a personal finance app built around simple behavioral nudges. It categorizes spending automatically using smart rules, helps you visualize cashflow with simple charts, and offers goal-based savings buckets. Users can set recurring transfers, get bill reminders, and receive tailored tips for lowering monthly costs. The app prioritizes privacy and local encryption, and shows clear impact of small changes over time. With scenario planners and a debt-paydown wizard, MoneyMate makes financial planning manageable and motivating.",
@@ -91,7 +91,7 @@
   },
   {
     "id": 6,
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "StudyBuddy",
     "companyName": "BrightEdge",
     "description": "StudyBuddy transforms learning into an active, manageable routine. Lessons are broken into short, focused sessions with retrieval practice built in. The app offers spaced repetition, flexible flashcards, and collaborative study rooms for group quizzes. Teachers and tutors can create custom modules, assign practice sets, and track student progress with analytics. Rich media, quick concept maps, and inline practice questions help learners convert passive reading into long-term memory. StudyBuddy adapts to your pace and gives clear guidance on where to focus next.",
@@ -109,7 +109,7 @@
   },
   {
     "id": 7,
-    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+    "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "TuneStream",
     "companyName": "AcousticCloud",
     "description": "TuneStream is a streamlined music player focused on discovery and curation. Personalized daily mixes, mood-based stations, and editorial playlists help you find new favorites. The app offers gapless playback, smart downloads for offline listening, and easy playlist collaboration. Social sharing and embedded artist bios deepen connection to the music, while low-latency streaming keeps playback snappy. TuneStream also supports lyrics integration, concert alerts, and podcast discovery so audio lives in one elegant place.",
@@ -127,7 +127,7 @@
   },
   {
     "id": 8,
-    "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+    "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "DriveSync",
     "companyName": "Nimbus Tech",
     "description": "DriveSync makes file storage and sharing effortless. It automatically backs up photos and documents, lets you preview files without downloading, and supports collaborative editing with comments. Smart search indexes content by text and metadata so you find files quickly. The app offers team spaces with permission controls, link expiration, and audit logs for enterprise security. With offline mode and selective sync, you keep the files you need on device while protecting storage space.",
@@ -145,7 +145,7 @@
   },
   {
     "id": 9,
-    "image": "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
+   "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "PocketJournal",
     "companyName": "MindWorks",
     "description": "PocketJournal encourages daily reflection through prompts, mood tracking, and private journaling features. It offers secure encryption, optional passcode locks, and cloud sync so entries are accessible across devices. The app includes templated prompts for gratitude, productivity reviews, and micro-reflections to build consistent journaling habits. Visualizations show mood trends over weeks and months, enabling introspection and behavior adjustments. With a calm interface and soft animations, PocketJournal creates a safe space for regular self-checkins.",
@@ -163,7 +163,7 @@
   },
   {
     "id": 10,
-    "image": "https://images.unsplash.com/photo-1515169067865-5387ec356754",
+   "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "Newsly",
     "companyName": "SignalPoint",
     "description": "Newsly delivers balanced, bite-sized news built for attention economy constraints. Users choose trusted sources and topical feeds; the app summarizes long articles into key insights and offers audio narrations for commute listening. Personalized collections let you curate reading lists and share highlights with teams. Newsly emphasizes transparency with source context, original publication date, and in-depth explainer threads for complex stories. Offline reading, push summaries, and configurable digest times help users stay informed without overwhelm.",
@@ -181,7 +181,7 @@
   },
   {
     "id": 11,
-    "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528",
+     "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "TrailTracker",
     "companyName": "Outdoorly",
     "description": "TrailTracker is built for hikers and outdoor enthusiasts who want reliable trail maps and activity logs. It caches map tiles for offline use, displays elevation profiles, and logs GPS routes with distance, elevation gain, and pace. Users can publish trip notes, share photo waypoints, and discover nearby trails with difficulty ratings. Integrated safety features let you share live location with contacts and download emergency guides. With curated trail recommendations and seasonal alerts, TrailTracker helps you explore safely and confidently.",
@@ -199,7 +199,7 @@
   },
   {
     "id": 12,
-    "image": "https://images.unsplash.com/photo-1508830524289-0adcbe822b40",
+   "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "CalmNest",
     "companyName": "SereneLabs",
     "description": "CalmNest is a guided mental wellness app offering breathing exercises, micro-meditations, and sleep stories. It tailors sessions by time-of-day and stress signals, and provides mood check-ins that help the system recommend content. The app also lets users schedule daily reminders and short reflection prompts. For those who struggle with sleep onset, CalmNest provides layered soundscapes and progressive muscle relaxation sequences. Data privacy is prioritized and personal journaling remains private by default.",
@@ -217,7 +217,7 @@
   },
   {
     "id": 13,
-    "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
+    "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "LangLeap",
     "companyName": "Polyglot Labs",
     "description": "LangLeap is a language learning experience that focuses on speaking confidence and real conversation. Micro-lessons emphasize pronunciation, context, and cultural notes. The app pairs machine-graded speaking drills with human tutor corrections for a blended learning loop. Daily practical tasks encourage using the language outside the app, and streaks keep learners consistent. Rich media dialogues and adaptive error-focused reviews ensure weak points are turned into strengths over time.",
@@ -235,7 +235,7 @@
   },
   {
     "id": 14,
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "ShopSleek",
     "companyName": "Mercato",
     "description": "ShopSleek curates shopping into fast, inspiration-driven sessions. The app blends personalized recommendations with seamless checkout, wishlists, and price-drop alerts. Collections are updated daily by stylist teams and user-created boards. With one-tap saved payment and frictionless returns, it aims to reduce cart abandonment. Deep search and filter layers help you find items quickly, while AR try-on features let you preview products before purchase.",
@@ -253,7 +253,7 @@
   },
   {
     "id": 15,
-    "image": "https://images.unsplash.com/photo-1496302669340-7a2f3a1f0b3b",
+    "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "EventFlow",
     "companyName": "GatherWorks",
     "description": "EventFlow simplifies event planning and attendance. It centralizes invites, scheduling, ticketing, and attendee messaging. Organizers can set agendas, assign tasks, and publish maps for venues. Attendees get personalized schedules, networking suggestions, and real-time updates. Post-event analytics measure engagement and feedback so organizers can improve future gatherings. With ticket scanning and secure payments built in, EventFlow covers the full lifecycle of events small to large.",
@@ -271,7 +271,7 @@
   },
   {
     "id": 16,
-    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+    "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "MapMyRun",
     "companyName": "StrideTech",
     "description": "MapMyRun is focused on runners who want detailed metrics and route discovery. The app records GPS routes, cadence, and pace, and provides training plans for events. Community challenges and group runs keep motivation high, and route heatmaps reveal popular training paths. Advanced metrics like ground contact time and vertical oscillation help serious athletes monitor form. Smart notifications and adaptive weekly mileage prevent overtraining while keeping progress consistent.",
@@ -289,8 +289,7 @@
   },
   {
     "id": 17,
-    "image": "https://images.unsplash.com/photo-1506765515384-028b60a970df",
-    "title": "MindMap Pro",
+  "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "companyName": "Ideation Labs",
     "description": "MindMap Pro helps teams capture ideas visually and iterate quickly. It offers infinite canvases, drag-and-drop nodes, and collaborative cursors so multiple people can build diagrams in real time. Templates speed up brainstorming sessions and export options let you convert maps into slides or project tasks. Built-in voting and comment threads help teams converge on decisions faster. Integration with popular task managers turns agreed ideas into action without leaving the app.",
     "size": 46.7,
@@ -307,7 +306,7 @@
   },
   {
     "id": 18,
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+   "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "ScanIt",
     "companyName": "Paperless Co.",
     "description": "ScanIt replaces bulky scanners with a phone-based scanning workflow that auto-crops, corrects perspective, and OCRs text. Users can create PDFs, searchable documents, and share with colleagues from the app. Integrated templates support invoices, receipts, and ID capture. Multi-page capture and cloud backup ensure documents are accessible across devices. Advanced users can apply bulk renaming rules and set up automated export to cloud storage or email.",
@@ -325,7 +324,7 @@
   },
   {
     "id": 19,
-    "image": "https://images.unsplash.com/photo-1503602642458-232111445657",
+    "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "ClipStudio",
     "companyName": "FrameForge",
     "description": "ClipStudio is a mobile video editor built for creators who edit on the go. It provides multi-track editing, motion titles, color grading presets, and quick export templates for social platforms. The app supports green-screen effects, audio mixing, and frame-accurate trimming. Performance optimizations let you work with high-bitrate clips, while project autosave prevents data loss. Integrated tutorials teach popular editing workflows and creator templates accelerate production.",
@@ -343,7 +342,7 @@
   },
   {
     "id": 20,
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "RideNow",
     "companyName": "UrbanMotion",
     "description": "RideNow offers fast, reliable ride-hailing with upfront pricing and route sharing. The app focuses on safety features like verified driver IDs, driver ratings, and SOS integration. Users can schedule rides, select vehicle types, and split fares with friends. Built-in receipts and driver tip flows simplify payments. Live driver tracking and ETA updates give peace of mind during every trip.",
@@ -361,7 +360,7 @@
   },
   {
     "id": 21,
-    "image": "https://images.unsplash.com/photo-1508385082359-fd0b2f7c38b9",
+     "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "GardenPlan",
     "companyName": "GreenThumb",
     "description": "GardenPlan helps gardeners design, plan, and track plantings across seasons. It offers plant-specific care schedules, pest alerts, and companion-planting suggestions. Users log watering, fertilizing, and harvests while photos help track progress. A shared garden feature lets communities exchange tips and swap seeds. Weather-aware reminders adjust care guidance so plants thrive through seasonal shifts.",
@@ -379,7 +378,7 @@
   },
   {
     "id": 22,
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "KidsTunes",
     "companyName": "PlayfulMedia",
     "description": "KidsTunes is a safe audio player for children with curated songs, stories, and interactive sing-alongs. The app has parental controls, screen-limited modes, and offline playlists for travel. Content is hand-selected for age-appropriateness, and visual interfaces are optimized for small hands. Daily listening goals encourage creativity and language exposure while parents can review listening history and manage content.",
@@ -397,7 +396,7 @@
   },
   {
     "id": 23,
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+   "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "CryptoWatch",
     "companyName": "BlockSense",
     "description": "CryptoWatch tracks crypto markets in real time, offers customizable alerts, and provides portfolio analytics. The app includes on-chart annotations, trade simulators, and educational explainers to help new users understand volatility. Security-first design keeps private keys separate and offers multi-factor options. Users can follow watchlists and receive market sentiment summaries for quicker decisions.",
@@ -415,7 +414,7 @@
   },
   {
     "id": 24,
-    "image": "https://images.unsplash.com/photo-1506619216599-9d16d0908f04",
+    "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "BreatheWell",
     "companyName": "ZenWorks",
     "description": "BreatheWell teaches breathing techniques for calm, focus, and sleep. Sessions adapt by length and intensity based on what you select, and visual breath guides help anchor attention. The app also integrates brief body scans and micro-break prompts to interrupt long stretches of sitting. Short daily streaks encourage habit formation and reduce stress through consistent practice.",
@@ -433,7 +432,7 @@
   },
   {
     "id": 25,
-    "image": "https://images.unsplash.com/photo-1504215680853-026ed2a45def",
+     "image": "https://i.ibb.co/kgvnynt8/demo-app-6.webp",
     "title": "ClipNotes",
     "companyName": "QuickDocs",
     "description": "ClipNotes is a capture-first note app that turns clipped web content, images, and voice memos into searchable notes. It uses OCR, tag suggestions, and link previews so saved items remain actionable. Quick templates for meeting notes and interview logs make it popular among professionals. Integration with task managers converts notes into next steps automatically.",
@@ -451,7 +450,7 @@
   },
   {
     "id": 26,
-    "image": "https://images.unsplash.com/photo-1494173853739-c21f58b16055",
+    "image": "https://i.ibb.co/8g53Kfnj/demo-app-1.webp",
     "title": "WeatherNow",
     "companyName": "SkyMetrics",
     "description": "WeatherNow provides hyperlocal forecasts, severe weather alerts, and radar visualizations. The app blends concise daily and hourly forecasts with long-term trend visualizations for planning. Widgets and watch support keep forecasts easily accessible, while weather-based recommendations suggest clothing or travel changes. With accurate precipitation predictions and push alerts, WeatherNow keeps you a step ahead of changing conditions.",
@@ -469,7 +468,7 @@
   },
   {
     "id": 27,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8",
+    "image": "https://i.ibb.co/xPvFPZW/demo-app-2.webp",
     "title": "StockPilot",
     "companyName": "EquityWave",
     "description": "StockPilot is built for retail investors who want a powerful but approachable market tool. It offers watchlists, earnings calendars, news aggregation, and simple option views. The insights feed highlights unusual volume and sentiment shifts so users can spot opportunities. Portfolio tracking and quick rebalancing tools help maintain target allocations. A sandbox mode lets users test strategies without real capital.",
@@ -487,7 +486,7 @@
   },
   {
     "id": 28,
-    "image": "https://images.unsplash.com/photo-1503602642458-232111445657",
+    "image": "https://i.ibb.co/mCdMX4Js/demo-app-4.webp",
     "title": "ArtBoard",
     "companyName": "Canvas Labs",
     "description": "ArtBoard brings sketching and vector design to mobile with pressure sensitivity, layers, and export formats for printing. The brush engine is tuned for natural feeling strokes while vector tools maintain crisp shapes for logos and icons. Collaboration features let teams annotate and iterate on mockups with version history. ArtBoard bridges concept sketches and production-ready assets.",
@@ -505,7 +504,7 @@
   },
   {
     "id": 29,
-    "image": "https://images.unsplash.com/photo-1515169067865-5387ec356754",
+    "image": "https://i.ibb.co/v6QwdWZ1/demo-app-5.webp",
     "title": "ScanShare",
     "companyName": "DocuFlow",
     "description": "ScanShare streamlines document capture for teams who need fast searchable archives. Built-in OCR, metadata tagging, and auto-routing rules help keep documents organized. The app can auto-detect receipts, invoices, and contracts, and route them to appropriate workflows. Audit trails and permission controls support compliance needs while mobile-first capture keeps operations moving.",
@@ -523,7 +522,7 @@
   },
   {
     "id": 30,
-    "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231",
+    "image": "https://i.ibb.co/kgvnynt8/demo-app-6.webp",
     "title": "PocketPlay",
     "companyName": "GamePocket",
     "description": "PocketPlay is a casual gaming hub with quick-to-learn titles and social leaderboards. The library emphasizes snackable gameplay designed for short breaks. Players can join tournaments, claim daily rewards, and share clips of top plays. With cross-device sync and adaptive difficulty, it keeps casual gamers coming back for quick bursts of fun.",
